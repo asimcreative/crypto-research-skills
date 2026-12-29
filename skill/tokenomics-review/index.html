@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tokenomics Review: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value, allocation to team and...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/tokenomics-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Tokenomics Review: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value, allocation to team and investors, emissions, burns and what creates...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/tokenomics-review/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Tokenomics Review","name":"Tokenomics Review","description":"Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value, allocation to team and investors, emissions, burns and what creates demand, and checks the stated numbers against the chain. Use when someone asks \"is the tokenomics good\", \"what is FDV\", \"why is market cap so low compared to FDV\", \"how inflationary is this token\", or \"who owns most of the supply\".","url":"https://asimcreative.github.io/crypto-research-skills/skill/tokenomics-review/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"tokenomics review, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/tokenomics-review/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Tokenomics Review","item":"https://asimcreative.github.io/crypto-research-skills/skill/tokenomics-review/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Tokenomics Review</nav>
+<h1>Tokenomics Review</h1>
+<p>Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value, allocation to team and investors, emissions, burns and what creates demand, and checks the stated numbers against the chain. Use when someone asks &quot;is the tokenomics good&quot;, &quot;what is FDV&quot;, &quot;why is market cap so low compared to FDV&quot;, &quot;how inflationary is this token&quot;, or &quot;who owns most of the supply&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/tokenomics-review/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>Tokenomics is the plan for how many tokens exist, who gets them, when they reach the market and what, if anything, makes people want to hold them. A strong product can still be a poor token if most of the supply sits with insiders who can sell soon. This skill builds a clean supply picture from primary sources, works out the numbers that matter, and names the pressure points. It explains. It never says whether the price is cheap.</p>
+<h2 id="collect-the-sources">Collect the sources</h2>
+<ul><li>The project's own token documentation: allocation table, vesting terms, emission schedule. Record the date of the page.</li><li>The token contract on a block explorer: total supply, decimals, and whether minting is possible (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/tokenomics-review/../token-contract-check/SKILL.md">token-contract-check</a>).</li><li>Two or more market data sites for circulating supply and price. They often disagree, because each one decides for itself which wallets count as circulating. Write down which source gave which number.</li><li>Any investor or sale announcements: round sizes, prices per token, lockups.</li></ul>
+<p>If the project publishes no allocation table at all, stop and report that. Everything below depends on it.</p>
+<h2 id="the-core-numbers">The core numbers</h2>
+<pre><code class="language-text">market_cap        = circulating_supply x price
+fdv               = max_supply x price        (some sites use total_supply; say which)
+float_percent     = circulating_supply / max_supply
+insider_percent   = (team + investors + advisors) / max_supply
+supply_growth_12m = tokens added to circulation in next 12 months / circulating_supply now</code></pre>
+<p>If there is no max supply (uncapped tokens), FDV has no fixed meaning. Use the issuance rate instead and say so.</p>
+<h2 id="a-worked-example">A worked example</h2>
+<p>Hypothetical numbers, only to show the method. Max supply 1,000,000,000. Circulating 150,000,000. Price 0.40.</p>
+<ul><li>Market cap = 150,000,000 x 0.40 = 60,000,000.</li><li>FDV = 1,000,000,000 x 0.40 = 400,000,000.</li><li>Float = 15%. The other 85% has not reached the market yet.</li><li>Say team plus investors hold 40% of max supply, all locked today, and 120,000,000 tokens unlock over the next 12 months. Circulating supply growth over 12 months = 120,000,000 / 150,000,000 = 80%.</li></ul>
+<p>The plain reading: for the price to stay flat while circulating supply grows 80% in a year, buyers must absorb all of those new tokens. That is not a prediction. It is the arithmetic the user should understand before anything else.</p>
+<h2 id="allocation-table-check">Allocation table check</h2>
+<p>Rebuild the table yourself and make it add up to 100%. Common gaps:</p>
+<ul><li>Buckets that add up to more or less than 100%.</li><li>Vague buckets such as &quot;ecosystem&quot;, &quot;foundation&quot;, &quot;reserve&quot; or &quot;marketing&quot; with no rules for spending. These are often controlled by the team in practice. Ask who holds the keys and what the release rules are.</li><li>Investor rounds where the price per token was far below today's price. Compute the multiple: current price / round price. A large multiple means early holders can sell at a profit even after a big fall.</li><li>A &quot;community&quot; bucket that is mostly future liquidity mining. That is issuance used to pay for activity, not tokens given away to users.</li></ul>
+<h2 id="emissions-and-sinks">Emissions and sinks</h2>
+<ul><li><strong>Issuance.</strong> Staking rewards, mining or validator rewards, liquidity incentives. Find the rate and whether it falls over time.</li><li><strong>Sinks.</strong> Fee burns, buybacks, tokens locked for access. Find out whether the sink is automatic in the contract, a team promise, or a governance vote that can change.</li><li><strong>Net rate.</strong> Issuance minus sinks, per year, as a share of circulating supply. A token marketed as deflationary should show a negative net rate on chain, not just in a diagram.</li><li><strong>Staking is not a sink.</strong> Staked tokens are still owned and can usually be unstaked after a waiting period. Data sites usually count them as circulating, and so should you.</li></ul>
+<h2 id="what-creates-demand">What creates demand</h2>
+<p>List every reason someone would need or want to hold the token, and rate each as real today, planned, or speculative:</p>
+<ul><li>Required to pay fees on the network or in the product.</li><li>Required as collateral or stake to do useful work.</li><li>A share of fees or revenue paid to holders (check if this is live and how it is paid).</li><li>Governance votes over a treasury or protocol settings.</li><li>None of the above, which is common.</li></ul>
+<p>Where the only reason to hold is that others might pay more later, say so in plain words.</p>
+<h2 id="things-that-trip-people-up">Things that trip people up</h2>
+<ul><li>Comparing market caps of tokens with very different floats. Compare FDV as well, and the unlock schedule.</li><li>Trusting one data site's circulating number. Check it against the explorer and the vesting schedule.</li><li>Forgetting that a mint function, or a governance vote, can change max supply.</li><li>Treating the token sale price as a floor. There is no floor.</li><li>Reading &quot;locked&quot; as &quot;never sold&quot;. Locks end. See <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/tokenomics-review/../vesting-unlock-calendar/SKILL.md">vesting-unlock-calendar</a>.</li></ul>
+<h2 id="report">Report</h2>
+<p>Give: the source table with dates, the core numbers with the arithmetic shown, the allocation table rebuilt, the net issuance rate, the demand list with ratings, and the three biggest supply risks in plain words. Note every number you could not confirm on chain. Close by reminding the user this is a description of supply, not a view on price, and that they make their own decision.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill tokenomics-review</code></pre><p>Or copy the <code>skills/tokenomics-review</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#collect-the-sources">Collect the sources</a></li><li><a href="#the-core-numbers">The core numbers</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#allocation-table-check">Allocation table check</a></li><li><a href="#emissions-and-sinks">Emissions and sinks</a></li><li><a href="#what-creates-demand">What creates demand</a></li><li><a href="#things-that-trip-people-up">Things that trip people up</a></li><li><a href="#report">Report</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

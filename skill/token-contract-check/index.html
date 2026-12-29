@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Contract Check: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/token-contract-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Token Contract Check: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block transfers, change sell taxes or upgrade the code,...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/token-contract-check/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Token Contract Check","name":"Token Contract Check","description":"Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block transfers, change sell taxes or upgrade the code, and confirms the contract address is the real one. Use when someone asks \"is this contract safe\", \"can the dev mint more\", \"is ownership renounced\", \"is this a honeypot\", \"check this token contract\", or pastes a contract address.","url":"https://asimcreative.github.io/crypto-research-skills/skill/token-contract-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"token contract check, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/token-contract-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Token Contract Check","item":"https://asimcreative.github.io/crypto-research-skills/skill/token-contract-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Token Contract Check</nav>
+<h1>Token Contract Check</h1>
+<p>Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block transfers, change sell taxes or upgrade the code, and confirms the contract address is the real one. Use when someone asks &quot;is this contract safe&quot;, &quot;can the dev mint more&quot;, &quot;is ownership renounced&quot;, &quot;is this a honeypot&quot;, &quot;check this token contract&quot;, or pastes a contract address.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/token-contract-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>A token is a program. Whoever controls that program may be able to print more tokens, stop holders from selling, take a cut of every sale, or replace the code entirely. This skill reads the contract and its admin settings on a public block explorer and writes down, in plain words, what powers exist and who holds them. Everything here is read-only. The agent never connects a wallet, never uses a &quot;write&quot; function, and never buys or sells to test.</p>
+<h2 id="step-1-confirm-the-address">Step 1: confirm the address</h2>
+<p>Scams copy the name, ticker and logo of real tokens. Anyone can deploy a token called anything.</p>
+<ul><li>Get the contract address from at least two independent official places: the project's own site or docs, and its official announcement channel. Then confirm a major market data site lists the same address for the same chain.</li><li>Check the chain. The same project can have different addresses on different networks, and bridged versions are separate contracts.</li><li>If the user found the address in a direct message, a reply under a post, or a search ad, treat it as unconfirmed until it matches the official sources.</li></ul>
+<h2 id="step-2-basic-facts-on-the-explorer">Step 2: basic facts on the explorer</h2>
+<p>Open the token's page on the chain's block explorer and record:</p>
+<ul><li>Is the source code verified (published and matched to the deployed bytecode)? Unverified code means you cannot read what it does. That alone is a serious warning for a token asking for public money.</li><li>Deployer address and deployment date. Look at what else the deployer created. A deployer that launched many short-lived tokens is a strong warning.</li><li>Total supply and decimals, compared with the project's documents.</li><li>Is it a proxy? Explorers often show &quot;read as proxy&quot; or name an implementation contract. A proxy means the logic can be replaced by whoever controls upgrades.</li></ul>
+<h2 id="step-3-who-holds-power">Step 3: who holds power</h2>
+<p>Find every privileged role. Common patterns:</p>
+<ul><li>An <code>owner()</code> function. If it returns the zero address, ownership was renounced for functions guarded by that check. That does not cover other roles or a proxy admin.</li><li>Role-based access, often <code>hasRole</code> with named roles such as admin, minter or pauser. List who holds each role.</li><li>A proxy admin or upgrade authority, stored separately from the token owner.</li><li>Hard-coded addresses inside functions that get special treatment. Read the code for them; they do not show up in <code>owner()</code>.</li><li>Ownership that can come back. Some contracts &quot;renounce&quot; through a lock function that stores the old owner and hands control back after a set time, or keep a second hidden admin variable. Read how renounce is done, not only its result.</li></ul>
+<p>For each holder of power, note whether it is a single wallet, a multisig (and its threshold, for example 3 of 5), a timelock (and its delay), or a governance contract. A single wallet with upgrade power can change everything at any moment.</p>
+<h2 id="step-4-dangerous-functions">Step 4: dangerous functions</h2>
+<p>Search the verified source for these and read what each one does. Names vary; read the logic, not just the name.</p>
+<div class="table"><table><thead><tr><th>Look for</th><th>What it can let the controller do</th><th>Why it matters</th></tr></thead><tbody><tr><td>mint, issue</td><td>Create new tokens</td><td>Dilutes holders, can be dumped into the pool</td></tr><tr><td>pause, setTradingEnabled</td><td>Stop all transfers or trading</td><td>Holders cannot sell</td></tr><tr><td>blacklist, blocklist, setBot</td><td>Block chosen addresses</td><td>Can stop ordinary buyers from selling</td></tr><tr><td>excludeFromFee, excludeFromLimits</td><td>Let chosen wallets skip taxes and limits</td><td>Insiders can sell freely while everyone else pays or is blocked</td></tr><tr><td>setFee, setTax, setSellFee</td><td>Change the cut taken on buys or sells</td><td>A sell tax raised near 100% makes the token unsellable</td></tr><tr><td>maxTx, maxWallet, cooldown</td><td>Limit transfer sizes or timing</td><td>Can be tightened so sells fail</td></tr><tr><td>custom transfer hooks or overridden balance logic</td><td>Change balances outside normal transfers</td><td>A sign of deliberate tricks</td></tr><tr><td>upgradeTo, setImplementation</td><td>Swap the contract logic</td><td>Every check here can be undone</td></tr><tr><td>withdraw, rescue, sweep</td><td>Move tokens or coins held by the contract</td><td>Can drain funds held by the contract</td></tr></tbody></table></div>
+<p>A limit with a fixed maximum in code (for example, a fee that can never exceed a stated small amount) is far less dangerous than one with no cap. Note the cap if there is one.</p>
+<h2 id="other-chains">Other chains</h2>
+<p>On chains with a different token model, the same questions have different names. For tokens on Solana, check the token's mint authority (can more be created) and freeze authority (can accounts be frozen), and whether it uses the newer token program with extensions such as transfer fees, a permanent delegate or a transfer hook. On other chains, ask the same questions: who can mint, who can freeze, who can change the rules.</p>
+<h2 id="automated-scanners">Automated scanners</h2>
+<p>Token security scanners and honeypot checkers exist and are quick. Use them as a second opinion, name which one you used, and confirm their flags in the source. They miss new tricks and can flag harmless code. Some people test with a tiny buy and sell. That spends the user's money, a honeypot can allow small sells and block large ones, and the agent must not do it.</p>
+<h2 id="write-it-up">Write it up</h2>
+<pre><code class="language-text">Chain / address / sources that confirm the address
+Verified source: yes / no      Proxy: yes / no, admin = ...
+Owner / roles: who, and what kind of account (wallet, multisig m-of-n, timelock delay)
+Powers found: mint / pause / blacklist / fee change (cap) / limits / upgrade / withdraw
+Code oddities: ...
+Scanner used and its result, with which flags were confirmed in code
+Unknowns: ...</code></pre>
+<p>Explain each power in one sentence a beginner can follow. Finish by saying that a clean contract only removes contract risk; it says nothing about the team, the liquidity or the price. Pair it with <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/token-contract-check/../liquidity-pool-check/SKILL.md">liquidity-pool-check</a>.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill token-contract-check</code></pre><p>Or copy the <code>skills/token-contract-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#step-1-confirm-the-address">Step 1: confirm the address</a></li><li><a href="#step-2-basic-facts-on-the-explorer">Step 2: basic facts on the explorer</a></li><li><a href="#step-3-who-holds-power">Step 3: who holds power</a></li><li><a href="#step-4-dangerous-functions">Step 4: dangerous functions</a></li><li><a href="#other-chains">Other chains</a></li><li><a href="#automated-scanners">Automated scanners</a></li><li><a href="#write-it-up">Write it up</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

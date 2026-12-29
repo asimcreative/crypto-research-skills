@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Explorer Reading: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Teaches how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/block-explorer-reading/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Block Explorer Reading: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Teaches how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a contract from a wallet and avoid fake token...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/block-explorer-reading/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Block Explorer Reading","name":"Block Explorer Reading","description":"Teaches how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a contract from a wallet and avoid fake token transfers and poisoned addresses. Use when someone pastes a transaction hash or address and asks \"did my transaction go through\", \"what does this transaction mean\", \"where did my tokens go\", \"how do I read Etherscan\", or \"trace this wallet\".","url":"https://asimcreative.github.io/crypto-research-skills/skill/block-explorer-reading/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"block explorer reading, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/block-explorer-reading/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Block Explorer Reading","item":"https://asimcreative.github.io/crypto-research-skills/skill/block-explorer-reading/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Block Explorer Reading</nav>
+<h1>Block Explorer Reading</h1>
+<p>Teaches how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a contract from a wallet and avoid fake token transfers and poisoned addresses. Use when someone pastes a transaction hash or address and asks &quot;did my transaction go through&quot;, &quot;what does this transaction mean&quot;, &quot;where did my tokens go&quot;, &quot;how do I read Etherscan&quot;, or &quot;trace this wallet&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/block-explorer-reading/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>A block explorer is a public website that shows what is recorded on a blockchain: every transaction, every address balance and every token contract. It is the first tool for almost every on-chain question, and it is read-only, so looking costs nothing and risks nothing. This skill explains what each part of the page means, in what order to read it, and the tricks that make beginners misread it. The agent explains what the page shows. It never asks for keys and never connects a wallet to the explorer.</p>
+<h2 id="pick-the-right-explorer">Pick the right explorer</h2>
+<ul><li>Each chain has its own explorer. An address can be valid on several chains that share a format, so a payment &quot;missing&quot; on one chain may be sitting on another. Ask which network the user selected when sending.</li><li>Reach the explorer by typing its address or using a saved bookmark. Fake explorer sites exist and some push wallet connection or downloads.</li></ul>
+<h2 id="reading-a-transaction-on-an-account-based-chain">Reading a transaction on an account-based chain</h2>
+<p>For chains that work like accounts with balances (most smart-contract chains), read these fields in order:</p>
+<ol><li><strong>Status.</strong> Success, failed, or pending. A failed transaction usually still paid a network fee, but the transfer did not happen.</li><li><strong>Block and confirmations.</strong> How many blocks have been added since. Exchanges wait for a set number before crediting a deposit; the number is set by each exchange.</li><li><strong>From.</strong> The address that signed and paid the fee.</li><li><strong>To.</strong> For a plain coin transfer, this is the recipient. For a token transfer or any app action, this is usually the contract that was called, not the person who received tokens.</li><li><strong>Value.</strong> The amount of the chain's native coin sent. Zero is normal for token transfers.</li><li><strong>Token transfers.</strong> A separate section listing the tokens that actually moved, from whom, to whom. This is where the real recipient of a token transfer shows up.</li><li><strong>Method or function.</strong> The action called, such as transfer, approve, swap. An &quot;approve&quot; moves nothing but grants spending rights (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/block-explorer-reading/../wallet-approval-review/SKILL.md">wallet-approval-review</a>).</li><li><strong>Fee.</strong> Gas used times gas price, paid in the native coin.</li><li><strong>Internal transactions and logs.</strong> Movements made by contracts during the call. Check these when funds seem to vanish inside a swap or a bridge.</li></ol>
+<h2 id="reading-a-transaction-on-a-coin-output-chain">Reading a transaction on a coin-output chain</h2>
+<p>Bitcoin and similar chains do not have balances on accounts. A transaction spends earlier outputs (inputs) and creates new ones (outputs).</p>
+<ul><li>One output usually goes to the recipient. Another often goes back to the sender as change, to a new address the sender's wallet controls. Beginners often think the change output was sent to a stranger.</li><li>The fee is the total of inputs minus the total of outputs. It is not shown as a separate transfer.</li></ul>
+<h2 id="reading-an-address-page">Reading an address page</h2>
+<ul><li><strong>Wallet or contract.</strong> A contract address has code; explorers show a contract tab. A wallet has none.</li><li><strong>Balances.</strong> Native coin and a token list. The token list can include spam tokens sent by strangers.</li><li><strong>History.</strong> Sort by oldest to see how the address was first funded. The first funder often says a lot about who controls it.</li><li><strong>Name tags.</strong> Labels such as an exchange name come from the explorer and the community. Useful, but not proof.</li></ul>
+<h2 id="tricks-that-fool-people">Tricks that fool people</h2>
+<ul><li><strong>Fake tokens.</strong> Anyone can create a token named after a famous stablecoin or coin. Check the contract address of a token in the transfer, not its name or logo.</li><li><strong>Fake transfers in history.</strong> Scammers make zero-value or tiny transfers so that a lookalike address appears in the user's history. Never copy an address from history without checking all of it.</li><li><strong>Spam tokens with a website in the name.</strong> Visiting that site and connecting a wallet is how many drains start. Ignore them; do not try to sell or move them.</li><li><strong>&quot;Pending&quot; for a long time.</strong> Usually a fee set too low, or a stuck earlier transaction from the same address on account-based chains. Explain the options the user's wallet offers, and let the user act.</li></ul>
+<h2 id="tracing-funds-a-few-hops">Tracing funds a few hops</h2>
+<p>To follow where money went, open the recipient address, look at its outgoing transfers just after it received the funds, and repeat. Write each hop as a line:</p>
+<pre><code class="language-text">hop | time | from | to | asset and amount | tx hash | label of the receiving address</code></pre>
+<p>Stop at an exchange deposit address, a mixer, a bridge, or after a handful of hops, and say where the trail ends. Do not claim to know who owns an address without evidence. For theft, this trail is what the user gives to the exchange and the police.</p>
+<h2 id="explain-the-result">Explain the result</h2>
+<p>Answer the user's actual question first, such as &quot;yes, it arrived&quot; or &quot;it failed and the fee was spent&quot;, then show which fields prove it, with the explorer link. Keep jargon out or define it in the same sentence.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill block-explorer-reading</code></pre><p>Or copy the <code>skills/block-explorer-reading</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#pick-the-right-explorer">Pick the right explorer</a></li><li><a href="#reading-a-transaction-on-an-account-based-chain">Reading a transaction on an account-based chain</a></li><li><a href="#reading-a-transaction-on-a-coin-output-chain">Reading a transaction on a coin-output chain</a></li><li><a href="#reading-an-address-page">Reading an address page</a></li><li><a href="#tricks-that-fool-people">Tricks that fool people</a></li><li><a href="#tracing-funds-a-few-hops">Tracing funds a few hops</a></li><li><a href="#explain-the-result">Explain the result</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

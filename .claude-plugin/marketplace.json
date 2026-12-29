@@ -1,0 +1,16 @@
+{
+  "name": "crypto-research-skills",
+  "description": "Researching a crypto token or project before you put money in. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "crypto-research-skills",
+      "source": "./",
+      "description": "Researching a crypto token or project before you put money in. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}

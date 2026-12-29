@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet Approval Review: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/wallet-approval-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Wallet Approval Review: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to revoke, while the user signs every revoke...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/wallet-approval-review/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Wallet Approval Review","name":"Wallet Approval Review","description":"Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to revoke, while the user signs every revoke themselves. Also explains signature requests such as permits before they are signed. Use when someone asks \"how do I revoke approvals\", \"what contracts can spend my tokens\", \"unlimited approval\", \"is this signature safe\", \"setApprovalForAll\", or worries after visiting a suspicious site.","url":"https://asimcreative.github.io/crypto-research-skills/skill/wallet-approval-review/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"wallet approval review, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/wallet-approval-review/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Wallet Approval Review","item":"https://asimcreative.github.io/crypto-research-skills/skill/wallet-approval-review/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Wallet Approval Review</nav>
+<h1>Wallet Approval Review</h1>
+<p>Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to revoke, while the user signs every revoke themselves. Also explains signature requests such as permits before they are signed. Use when someone asks &quot;how do I revoke approvals&quot;, &quot;what contracts can spend my tokens&quot;, &quot;unlimited approval&quot;, &quot;is this signature safe&quot;, &quot;setApprovalForAll&quot;, or worries after visiting a suspicious site.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/wallet-approval-review/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>On smart-contract chains, using an app often means giving its contract permission to move a token from your wallet. That permission stays in place after you leave the app, often for an unlimited amount, until you remove it. Old approvals to contracts that are later hacked, and approvals tricked out of users by fake sites, are a common way wallets are emptied. This skill reviews the approvals on the user's own wallet, explains each one, and helps plan clean-up. The user does all signing. The agent never asks for a seed phrase or private key, never connects to the wallet and never sends a transaction.</p>
+<h2 id="the-kinds-of-permission">The kinds of permission</h2>
+<ul><li><strong>Token allowance.</strong> A token contract records that a spender may move up to a set amount of the owner's tokens. Apps often ask for the largest possible amount, which wallets and tools show as &quot;unlimited&quot;.</li><li><strong>Approval for all.</strong> For NFT collections, one approval can let an operator move every item in that collection, including ones bought later.</li><li><strong>Signed permits.</strong> Some tokens and some shared permit contracts accept an off-chain signature that creates an allowance. Signing it costs no fee and looks like a harmless message, but it grants spending rights. Anyone holding the signature can submit it.</li><li><strong>Delegates on other chains.</strong> On Solana, a token account can have a delegate allowed to move a set amount. The same review idea applies.</li></ul>
+<h2 id="first-what-happened">First, what happened?</h2>
+<p>Ask the user which situation they are in, because the advice differs:</p>
+<ol><li><strong>Routine clean-up.</strong> No sign of trouble. Go through the list calmly.</li><li><strong>Signed something odd or visited a suspicious site.</strong> Review now, and revoke anything granted to an unknown spender around that time.</li><li><strong>Seed phrase or private key exposed.</strong> Revoking is not enough, because the attacker can sign anything. The urgent step is to create a new wallet on a clean device and move remaining funds there, starting with the most valuable. Say this first.</li></ol>
+<h2 id="list-the-approvals">List the approvals</h2>
+<ul><li>Use the approval checker on the chain's block explorer, or a reputable approval-checking tool reached from a bookmark or a typed address. Only the public address is needed to view approvals. Viewing never needs a wallet connection.</li><li>Record each row:</li></ul>
+<pre><code class="language-text">token or collection | spender address | spender label | amount (or all) | date granted | tx hash</code></pre>
+<ul><li>Check every chain the user has used. Approvals are per chain.</li></ul>
+<h2 id="judge-each-spender">Judge each spender</h2>
+<ul><li><strong>Identify it.</strong> Open the spender address on the explorer. Is it a verified contract with a recognised label for an app the user remembers using? Confirm the address against the app's own documentation where possible.</li><li><strong>Unknown or unverified spender.</strong> Highest priority to revoke, especially if granted around the time of a suspicious site visit.</li><li><strong>Unlimited allowance on a valuable token.</strong> Revoke or reduce if the app is no longer used.</li><li><strong>Old apps.</strong> Projects that have shut down or been hacked still hold their approvals. Revoke.</li><li><strong>Approval for all on an NFT collection to an unfamiliar operator.</strong> Revoke.</li></ul>
+<p>Present a ranked list: revoke now, revoke when convenient, keep (in active use and trusted).</p>
+<h2 id="revoking-done-by-the-user">Revoking, done by the user</h2>
+<p>A revoke is an on-chain transaction from the user's wallet that sets the allowance to zero or turns off approval for all. It costs a network fee per revoke on most chains. Before the user signs:</p>
+<ul><li>They should open the revoke tool from a trusted address, not a link someone sent.</li><li>The wallet's confirmation screen should show an approve call with an amount of zero, or approval for all set to false, for the right token and spender. If the screen shows anything else, such as a transfer or a new approval, stop.</li><li>If the wallet holds little of value, the fees may cost more than the risk. Let the user weigh that.</li></ul>
+<p>Get the user's explicit go-ahead for the plan, then let them do each revoke. Confirm afterwards by refreshing the approval list.</p>
+<h2 id="before-signing-anything-new">Before signing anything new</h2>
+<p>When the user shows a signature request, read it with them:</p>
+<ul><li>Which site is asking, and was it reached from a trusted address?</li><li>Is it a plain login message, or does it contain a spender, an amount, a deadline and a token, which are the parts of a permit?</li><li>Does the wallet's simulation or warning show tokens leaving?</li></ul>
+<p>If it grants spending rights to an address the user cannot identify, advise them not to sign. Small habits help: approve only the amount needed, and keep most funds in a separate wallet that never connects to new apps.</p>
+<h2 id="wrap-up">Wrap-up</h2>
+<p>Give the ranked approval list, the revoke plan the user approved, and any urgent step such as moving funds. Remind them that approvals are a recurring chore, not a one-time fix.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill wallet-approval-review</code></pre><p>Or copy the <code>skills/wallet-approval-review</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#the-kinds-of-permission">The kinds of permission</a></li><li><a href="#first-what-happened">First, what happened?</a></li><li><a href="#list-the-approvals">List the approvals</a></li><li><a href="#judge-each-spender">Judge each spender</a></li><li><a href="#revoking-done-by-the-user">Revoking, done by the user</a></li><li><a href="#before-signing-anything-new">Before signing anything new</a></li><li><a href="#wrap-up">Wrap-up</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

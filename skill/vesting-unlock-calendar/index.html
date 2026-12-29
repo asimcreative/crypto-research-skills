@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesting Unlock Calendar: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/vesting-unlock-calendar/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Vesting Unlock Calendar: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume, and checks the stated schedule against...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/vesting-unlock-calendar/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Vesting Unlock Calendar","name":"Vesting Unlock Calendar","description":"Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume, and checks the stated schedule against vesting contracts on chain. Use when someone asks \"when do the tokens unlock\", \"how big is the next unlock\", \"cliff and vesting schedule\", \"token unlock calendar\", or worries about supply hitting the market.","url":"https://asimcreative.github.io/crypto-research-skills/skill/vesting-unlock-calendar/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"vesting unlock calendar, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/vesting-unlock-calendar/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Vesting Unlock Calendar","item":"https://asimcreative.github.io/crypto-research-skills/skill/vesting-unlock-calendar/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Vesting Unlock Calendar</nav>
+<h1>Vesting Unlock Calendar</h1>
+<p>Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume, and checks the stated schedule against vesting contracts on chain. Use when someone asks &quot;when do the tokens unlock&quot;, &quot;how big is the next unlock&quot;, &quot;cliff and vesting schedule&quot;, &quot;token unlock calendar&quot;, or worries about supply hitting the market.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/vesting-unlock-calendar/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>Most new tokens launch with a small share of supply trading and the rest locked for insiders, the treasury and future rewards. Those locks end on a schedule. This skill turns the schedule into a dated table so the user can see each wave of new supply coming, how large it is compared with what already trades, and whether the chain agrees with what the project published. An unlock is not a sale. It only means the holder can sell.</p>
+<h2 id="gather-the-terms">Gather the terms</h2>
+<p>For each allocation bucket, collect from the project's official documentation and, where possible, the vesting contracts:</p>
+<ul><li>Total tokens in the bucket.</li><li>The start date the schedule counts from. This is usually the token generation event (TGE), the date the token first existed or first traded. Confirm which.</li><li>Amount released at the start, if any.</li><li>Cliff length: months with no release.</li><li>Whether anything releases at the end of the cliff in one lump.</li><li>Vesting length after the cliff, and the step (daily, monthly, quarterly, or continuous per block).</li></ul>
+<p>Write each rule down exactly as published, with the link and the date you read it. If two official pages disagree, record both and ask the team which one is current.</p>
+<h2 id="turn-rules-into-rows">Turn rules into rows</h2>
+<p>Work in calendar months from the start date. For a linear schedule:</p>
+<pre><code class="language-text">per_step = (bucket_total - start_release - cliff_release) / number_of_steps</code></pre>
+<p>Hypothetical example, only to show the method. Investors hold 200,000,000 tokens. Nothing at TGE, a 12-month cliff, then monthly release over 24 months, no lump at the cliff.</p>
+<ul><li>Months 1 to 12: 0 per month.</li><li>Months 13 to 36: 200,000,000 / 24 = 8,333,333 per month.</li><li>After month 36: fully unlocked.</li></ul>
+<p>Now a different design with the same total: 10% at the end of the cliff and the rest monthly over 24 months. Month 12 then releases 20,000,000 at once, and each later month releases 180,000,000 / 24 = 7,500,000. Same total, a very different first unlock. This is why the exact wording matters.</p>
+<p>Build one row per month and one column per bucket, then a total column and a running circulating supply.</p>
+<pre><code class="language-text">month, date, team, investors, treasury, rewards, total_new, circulating_after, new_as_pct_of_circulating</code></pre>
+<p>A small script or spreadsheet is fine. Show the formulas so the user can rerun it when terms change.</p>
+<h2 id="size-each-unlock">Size each unlock</h2>
+<p>Raw token counts mean little. For each month compute:</p>
+<ul><li><strong>New supply as a percent of circulating supply before the unlock.</strong> A month that adds a large share of what already trades is a month to mark.</li><li><strong>Unlock value at today's price, divided by average daily trading volume.</strong> This shows how many days of normal volume the unlock equals. Use a 30-day average from more than one source, and remember that reported volume can be inflated (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/vesting-unlock-calendar/../trading-volume-check/SKILL.md">trading-volume-check</a>).</li><li><strong>Who receives it.</strong> Investors who bought far below today's price have a different incentive from a team on a long contract or a rewards pool paid out slowly to many users.</li></ul>
+<p>Do not turn these into a price forecast. Markets often price known unlocks in advance, and some holders never sell. Say what the numbers are and leave it there.</p>
+<h2 id="check-the-chain">Check the chain</h2>
+<p>Published schedules are promises. Where vesting is enforced by a contract, the contract is the truth.</p>
+<ul><li>Find the vesting or lock contracts, either from the docs or by looking at the largest holders on the token's explorer page (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/vesting-unlock-calendar/../holder-concentration-check/SKILL.md">holder-concentration-check</a>).</li><li>Read the contract's public view functions or verified source for beneficiary, start, cliff, duration and released amount. Do this read-only. Never connect a wallet or use a write function.</li><li>Compare with the published terms. Note any bucket that is not in a contract at all and simply sits in a team or foundation wallet. That bucket is locked only by trust.</li><li>Watch for large transfers out of vesting contracts to exchange deposit addresses after past unlocks. That is evidence of how past recipients behaved, not proof of what the next one will do.</li></ul>
+<h2 id="traps">Traps</h2>
+<ul><li>Counting months from today instead of from the start date.</li><li>Missing a lump release at the cliff.</li><li>Forgetting buckets that are &quot;unlocked but held&quot;, such as a treasury that can spend at any time. They are not on the calendar but they are supply.</li><li>Assuming the schedule cannot change. Governance votes and team decisions have extended or shortened schedules on many projects. Note who has the power to change it.</li><li>Using data aggregator unlock pages without checking them against the documents and the chain. They are useful leads, not sources.</li></ul>
+<h2 id="what-to-deliver">What to deliver</h2>
+<p>A dated calendar table, a short list of the largest unlock months with their size against circulating supply and against volume, a note on which buckets are enforced on chain and which rest on trust, and a list of anything unconfirmed. State that unlocks show possible selling, not certain selling, and that the user decides what to do with the information.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill vesting-unlock-calendar</code></pre><p>Or copy the <code>skills/vesting-unlock-calendar</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-the-terms">Gather the terms</a></li><li><a href="#turn-rules-into-rows">Turn rules into rows</a></li><li><a href="#size-each-unlock">Size each unlock</a></li><li><a href="#check-the-chain">Check the chain</a></li><li><a href="#traps">Traps</a></li><li><a href="#what-to-deliver">What to deliver</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

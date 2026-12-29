@@ -1,0 +1,28 @@
+{
+  "name": "crypto-research-skills",
+  "title": "Crypto Research Skills",
+  "headline": "researching a crypto token or project before you put money in",
+  "description": "Agent skills for researching a crypto token or project before you buy",
+  "intro": "Crypto Research Skills is a free, open-source collection of 17 agent skills for checking a crypto token or project: reading the whitepaper, testing the tokenomics and unlocks, checking the team, reading the contract and liquidity on chain, and spotting scams. Each skill is a SKILL.md file that tells an AI agent what to find out first, what to check on chain, which traps to avoid and how to report what it found. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For anyone who is about to buy a token, join a project or hold a stablecoin and wants to know what they are getting into: beginners who have never opened a block explorer, and experienced holders who want a repeatable checklist. You get step-by-step research methods for whitepapers, supply and unlocks, contract permissions, liquidity locks, holder concentration, audits, governance, real usage and common scam patterns, plus a template for a dated, sourced research note. The skills explain and check. They never tell you what to buy, and they never connect a wallet or sign anything for you.",
+  "notice": "These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.",
+  "accent": "#2b2d6e",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "crypto", "cryptocurrency", "crypto-research", "due-diligence", "tokenomics", "whitepaper", "smart-contracts", "blockchain", "defi", "rug-pull", "scam-detection", "onchain-analysis", "stablecoins", "web3"],
+  "tryFirst": [
+    { "problem": "Someone sent me a new token and says it will go up. Is it a scam?", "skill": "scam-red-flags-screen" },
+    { "problem": "Can the developer mint more tokens or stop me from selling?", "skill": "token-contract-check" },
+    { "problem": "The site says liquidity is locked. How do I know that is true?", "skill": "liquidity-pool-check" },
+    { "problem": "Market cap looks small but FDV is huge. What does that mean for me?", "skill": "tokenomics-review" },
+    { "problem": "I connected my wallet to a strange site. What can it still do?", "skill": "wallet-approval-review" },
+    { "problem": "Turn everything I found into one note I can share with friends.", "skill": "token-research-report" }
+  ],
+  "faq": [
+    { "q": "What is the difference between market cap and fully diluted value?", "a": "Market cap is the circulating supply times the price. Fully diluted value is the maximum supply times the price, so it includes tokens that are still locked or not yet issued. A big gap between the two means a lot of supply has yet to reach the market." },
+    { "q": "Does renounced ownership mean a token contract is safe?", "a": "No. Renouncing removes only the powers guarded by the owner check. Other roles, a proxy admin that can upgrade the code, or hard-coded special addresses can still exist, so the contract and its admin settings need to be read in full." },
+    { "q": "Is a locked liquidity pool proof that a token cannot be rugged?", "a": "No. A lock protects only the share of liquidity it covers and only until its end date, and it should be checked on chain rather than trusted from a badge. The token contract can still allow minting, blocked sells or high sell taxes." },
+    { "q": "Does an audit mean a crypto project is safe?", "a": "An audit is one firm's review of specific code at one moment. Check that it is listed on the auditor's own site, that it covers the contracts actually deployed, and which findings were left open. It lowers some risks and removes none." },
+    { "q": "How can I tell if a crypto token's trading volume is fake?", "a": "Compare reported volume with order book depth and spread. Very high volume next to thin depth, flat volume around the clock, repeated trade sizes and volume concentrated on obscure exchanges are common signs of wash trading." },
+    { "q": "Can these skills tell me which crypto to buy?", "a": "No. They help you research and understand risk, and they leave the decision to you. For decisions that matter to your finances, talk to a licensed adviser where you live." }
+  ]
+}

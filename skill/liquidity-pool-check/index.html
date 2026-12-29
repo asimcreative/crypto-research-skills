@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidity Pool Check: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Checks the decentralised exchange pools where a token trades, including how deep they are, what a sell of a given size would do to the price, who holds the...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/liquidity-pool-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Liquidity Pool Check: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Checks the decentralised exchange pools where a token trades, including how deep they are, what a sell of a given size would do to the price, who holds the liquidity provider tokens or positions, and...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/liquidity-pool-check/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Liquidity Pool Check","name":"Liquidity Pool Check","description":"Checks the decentralised exchange pools where a token trades, including how deep they are, what a sell of a given size would do to the price, who holds the liquidity provider tokens or positions, and whether a liquidity lock is real and when it ends. Use when someone asks \"is liquidity locked\", \"can the dev pull liquidity\", \"how much slippage if I sell\", \"is this a rug pull risk\", \"LP burned\", or \"how deep is the pool\".","url":"https://asimcreative.github.io/crypto-research-skills/skill/liquidity-pool-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"liquidity pool check, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/liquidity-pool-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Liquidity Pool Check","item":"https://asimcreative.github.io/crypto-research-skills/skill/liquidity-pool-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Liquidity Pool Check</nav>
+<h1>Liquidity Pool Check</h1>
+<p>Checks the decentralised exchange pools where a token trades, including how deep they are, what a sell of a given size would do to the price, who holds the liquidity provider tokens or positions, and whether a liquidity lock is real and when it ends. Use when someone asks &quot;is liquidity locked&quot;, &quot;can the dev pull liquidity&quot;, &quot;how much slippage if I sell&quot;, &quot;is this a rug pull risk&quot;, &quot;LP burned&quot;, or &quot;how deep is the pool&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/liquidity-pool-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>For most new tokens the only place to sell is a decentralised exchange pool. If that pool is shallow, a modest sale crashes the price. If the person who supplied the liquidity can withdraw it, they can empty the pool and leave holders with tokens nobody can buy. That is the classic rug pull. This skill finds every pool, measures depth, estimates price impact for the user's own trade size, and checks who controls the liquidity and for how long.</p>
+<h2 id="what-to-ask-the-user">What to ask the user</h2>
+<ul><li>The token's contract address and chain (confirmed as in <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/liquidity-pool-check/../token-contract-check/SKILL.md">token-contract-check</a>).</li><li>The size of the trade they have in mind, in their own currency. Price impact depends on size, so a general answer is less useful.</li></ul>
+<h2 id="find-the-pools">Find the pools</h2>
+<ul><li>Use the token's explorer page and a DEX data site to list all pools: the paired asset (a major coin, a stablecoin, or another small token), the DEX, the pool type and its fee tier.</li><li>A pool paired with another small or related token is weaker than one paired with a major coin or a stablecoin, because both sides can fall together.</li><li>Note the total value in each pool in the user's currency, and compare the total across pools with the token's market cap. Thin liquidity against a large market cap means the quoted price cannot be realised by many holders at once.</li></ul>
+<h2 id="estimate-the-price-impact">Estimate the price impact</h2>
+<p>For a classic constant-product pool (both reserves multiply to a constant):</p>
+<pre><code class="language-text">amount_after_fee = amount_in x (1 - fee)
+amount_out       = reserve_out x amount_after_fee / (reserve_in + amount_after_fee)
+new_price        = new reserve_quote / new reserve_token</code></pre>
+<p>Hypothetical example, for method only. A pool holds 1,000,000 tokens and 50,000 stablecoins, so the spot price is 0.05. The fee is 0.3%. The user sells 50,000 tokens, worth 2,500 at spot.</p>
+<ul><li>After fee: 49,850 tokens go in.</li><li>Out: 50,000 x 49,850 / 1,049,850 = about 2,374 stablecoins, roughly 5% less than spot value.</li><li>Price after: about 47,626 / 1,049,850 = 0.0454, about 9% below where it started.</li></ul>
+<p>Many pools today use concentrated liquidity, where providers choose price ranges. Depth then depends on how much liquidity sits near the current price, and it can thin out quickly as price moves. For those pools, use the DEX's own quote for the user's size, or read the depth chart, rather than the formula above. Always say the estimate excludes other traders acting at the same time.</p>
+<h2 id="who-controls-the-liquidity">Who controls the liquidity</h2>
+<p>In classic pools, liquidity providers receive LP tokens that can be redeemed for their share of the pool. In concentrated pools, each position is usually an NFT. Find out where these sit:</p>
+<ul><li><strong>Burned.</strong> LP tokens sent to a burn address cannot be redeemed. That liquidity is permanent, though the token's own contract risks remain.</li><li><strong>Locked in a locker contract.</strong> Verify on chain, not from a screenshot or a badge on a website. Record the locker contract, the amount, the share of the pool it covers, the unlock date, and whether the lock owner can withdraw early or extend. A lock that ends next week protects little.</li><li><strong>In a wallet.</strong> If the deployer or a team wallet holds the LP tokens or position NFT, they can remove liquidity at any moment.</li><li><strong>Partly each.</strong> Add up the shares. &quot;Liquidity locked&quot; often means only part of it is.</li></ul>
+<p>Also check the pool's recent history: large liquidity removals, or liquidity added only minutes before a promotion push.</p>
+<h2 id="traps">Traps</h2>
+<ul><li>Trusting a &quot;locked&quot; badge without opening the lock contract.</li><li>Checking one pool when most trading happens in another.</li><li>Forgetting that a mint function or a sell tax in the token contract can wreck holders even when liquidity is locked forever.</li><li>Assuming the pool value stays still. If the token's price halves, the stablecoin side of the pool shrinks and depth drops with it.</li><li>Reading total value in the pool as money available to sellers. Only the paired-asset side pays sellers, and less of it with each sale.</li></ul>
+<h2 id="present-the-result">Present the result</h2>
+<pre><code class="language-text">Pools: DEX / pair / type / fee / value (date and time)
+Liquidity vs market cap: ...
+Price impact for the user's size: estimate with the arithmetic, or the DEX quote
+LP control: burned % / locked % until (date, contract) / in wallets %
+Recent liquidity changes: ...
+Concerns: ...</code></pre>
+<p>The agent does not place the trade or approve any token for a DEX. If the user decides to trade, they enter it themselves and should check the quoted output and slippage setting on the screen before signing.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill liquidity-pool-check</code></pre><p>Or copy the <code>skills/liquidity-pool-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-ask-the-user">What to ask the user</a></li><li><a href="#find-the-pools">Find the pools</a></li><li><a href="#estimate-the-price-impact">Estimate the price impact</a></li><li><a href="#who-controls-the-liquidity">Who controls the liquidity</a></li><li><a href="#traps">Traps</a></li><li><a href="#present-the-result">Present the result</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

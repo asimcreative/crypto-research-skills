@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holder Concentration Check: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/holder-concentration-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Holder Concentration Check: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing the ones that are not real holders, and...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/holder-concentration-check/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Holder Concentration Check","name":"Holder Concentration Check","description":"Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing the ones that are not real holders, and looking for linked wallets that one person may control. Use when someone asks \"who holds this token\", \"are the top holders whales\", \"is the supply concentrated\", \"is the dev holding a lot\", \"top 10 holders percentage\", or worries about a dump.","url":"https://asimcreative.github.io/crypto-research-skills/skill/holder-concentration-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"holder concentration check, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/holder-concentration-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Holder Concentration Check","item":"https://asimcreative.github.io/crypto-research-skills/skill/holder-concentration-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Holder Concentration Check</nav>
+<h1>Holder Concentration Check</h1>
+<p>Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing the ones that are not real holders, and looking for linked wallets that one person may control. Use when someone asks &quot;who holds this token&quot;, &quot;are the top holders whales&quot;, &quot;is the supply concentrated&quot;, &quot;is the dev holding a lot&quot;, &quot;top 10 holders percentage&quot;, or worries about a dump.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/holder-concentration-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>The holders tab on a block explorer looks simple and is easy to misread. The biggest address is often an exchange holding coins for thousands of customers, a liquidity pool, or a burn address that nobody controls. Meanwhile one insider may hold a large stake split across many fresh wallets that each look small. This skill labels the top holders, removes the addresses that are not real owners, groups wallets that move together, and gives a concentration figure the user can trust.</p>
+<h2 id="pull-the-list">Pull the list</h2>
+<ul><li>Open the token's holders tab on the explorer for the right chain and contract (confirm the address first, see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/holder-concentration-check/../token-contract-check/SKILL.md">token-contract-check</a>).</li><li>Take the top 50 holders, or top 100 for a widely held token. Record address, balance and share of supply, and the date and time you pulled it.</li><li>Note which supply figure the share uses: total supply or circulating. Explorers usually use total supply.</li></ul>
+<h2 id="label-every-address">Label every address</h2>
+<p>Go down the list and give each address a label with the evidence for it. Explorer name tags help, but check them; tags can be wrong or missing.</p>
+<div class="table"><table><thead><tr><th>Label</th><th>How to recognise it</th><th>Count as a holder?</th></tr></thead><tbody><tr><td>Burn</td><td>Zero address or a well-known dead address; no one holds the key</td><td>No; remove it from supply too</td></tr><tr><td>Liquidity pool</td><td>A DEX pair or pool contract</td><td>No, but note who controls its liquidity</td></tr><tr><td>Exchange</td><td>Explorer tag, or many small deposits in and large moves out</td><td>Usually no; it is many customers</td></tr><tr><td>Vesting or lock contract</td><td>Verified contract with beneficiary and schedule</td><td>Count the beneficiary, on the unlock dates</td></tr><tr><td>Treasury or foundation</td><td>Named in docs, often a multisig</td><td>Yes, as team-controlled</td></tr><tr><td>Staking contract</td><td>Contract holding tokens deposited by many users</td><td>No; it is pooled user funds</td></tr><tr><td>Bridge</td><td>Contract locking tokens for another chain</td><td>No; but bridged supply exists elsewhere</td></tr><tr><td>Ordinary wallet</td><td>No code at the address</td><td>Yes</td></tr></tbody></table></div>
+<p>When you are not sure, say &quot;unlabelled&quot; instead of guessing.</p>
+<h2 id="recompute-concentration">Recompute concentration</h2>
+<pre><code class="language-text">real_supply      = total_supply - burned
+counted_holders  = top holders after removing pools, exchanges, staking, bridges, burn
+top10_share      = sum of the 10 largest counted holders / real_supply
+insider_share    = team + treasury + investor wallets and their vesting contracts / real_supply</code></pre>
+<p>Hypothetical example, for method only. Total supply 100,000,000. The top address holds 20% and is a burn address, so real supply is 80,000,000. The next is an exchange at 12%, then a pool at 8%. After removing those, the ten largest counted holders hold 24,000,000 tokens, so top-10 share is 24,000,000 / 80,000,000 = 30%. The raw explorer list would have suggested a much higher figure, driven by addresses nobody can sell from.</p>
+<p>There is no fixed &quot;safe&quot; level. What matters is who the large holders are, whether their tokens are locked, and how their stakes compare with the liquidity available to sell into (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/holder-concentration-check/../liquidity-pool-check/SKILL.md">liquidity-pool-check</a>).</p>
+<h2 id="look-for-linked-wallets">Look for linked wallets</h2>
+<p>One person can hold a large share through many addresses. Signs that wallets are linked:</p>
+<ul><li>Funded with gas from the same source address, close together in time.</li><li>Bought in the same block or the first few blocks after liquidity was added. Early buyers in the opening blocks are often bots or the launch team.</li><li>Received tokens directly from the deployer or the team wallet, then never traded.</li><li>Send tokens to the same exchange deposit address.</li><li>Similar balances, created on the same day, with no other history.</li></ul>
+<p>Explorer funding traces and wallet-clustering tools can help; say which you used and how sure the link is. Linked wallets should be added together and reported as one group, with the evidence, using careful words such as &quot;these addresses appear to be controlled together&quot;.</p>
+<h2 id="holder-count-is-a-weak-signal">Holder count is a weak signal</h2>
+<p>A rising number of holders looks healthy but can be manufactured. Airdropping tiny amounts to thousands of addresses raises the count without any real buyers. Check the median holding and how many holders have a balance worth more than a trivial amount at today's price.</p>
+<h2 id="report-back">Report back</h2>
+<p>Give the date, the labelled top list, the raw and the adjusted top-10 share, the insider share with lock status, any linked wallet groups with evidence and confidence, and a plain summary of who could move the price by selling. Holdings change every block, so state that this is a snapshot. Do not call any wallet owner a scammer; describe what the chain shows.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill holder-concentration-check</code></pre><p>Or copy the <code>skills/holder-concentration-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#pull-the-list">Pull the list</a></li><li><a href="#label-every-address">Label every address</a></li><li><a href="#recompute-concentration">Recompute concentration</a></li><li><a href="#look-for-linked-wallets">Look for linked wallets</a></li><li><a href="#holder-count-is-a-weak-signal">Holder count is a weak signal</a></li><li><a href="#report-back">Report back</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

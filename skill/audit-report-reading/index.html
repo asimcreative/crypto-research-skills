@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit Report Reading: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/audit-report-reading/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Audit Report Reading: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity, and which findings were fixed or only...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/audit-report-reading/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Audit Report Reading","name":"Audit Report Reading","description":"Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity, and which findings were fixed or only acknowledged. Use when someone says \"it's audited, so it's safe\", asks \"is this audit real\", \"what does this audit say\", \"are the critical issues fixed\", or shares an audit PDF or a badge on a project site.","url":"https://asimcreative.github.io/crypto-research-skills/skill/audit-report-reading/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"audit report reading, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/audit-report-reading/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Audit Report Reading","item":"https://asimcreative.github.io/crypto-research-skills/skill/audit-report-reading/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Audit Report Reading</nav>
+<h1>Audit Report Reading</h1>
+<p>Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity, and which findings were fixed or only acknowledged. Use when someone says &quot;it's audited, so it's safe&quot;, asks &quot;is this audit real&quot;, &quot;what does this audit say&quot;, &quot;are the critical issues fixed&quot;, or shares an audit PDF or a badge on a project site.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/audit-report-reading/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>&quot;Audited&quot; is one of the most overused words in crypto marketing. An audit is a time-limited review, by one firm, of specific code at one moment. It can be excellent and still miss bugs, it can cover code that is not the code now running, and it can list serious problems the team chose not to fix. Some audit badges are simply fake. This skill checks whether the audit is real, what it covered, and what it really found.</p>
+<h2 id="is-the-audit-real">Is the audit real?</h2>
+<ul><li>Find the report on the audit firm's own website or its public report repository, not only on the project's site. Fake PDFs with real firm logos exist.</li><li>If the firm has no public list of reports, look for an announcement from the firm's own official channel naming the project.</li><li>Check the firm itself: a public team, a history of reports on known projects, and post-mortems where their audited code later failed. A firm nobody can trace adds little.</li><li>Distinguish an audit from other badges. Identity checks of the team (often called KYC badges), automated scanner reports, and &quot;listing reviews&quot; are not code audits.</li></ul>
+<h2 id="what-exactly-was-reviewed">What exactly was reviewed?</h2>
+<p>Every report has a scope section. Read it before the findings.</p>
+<ul><li><strong>Which repository and commit.</strong> Reports usually name a code repository and a commit hash, or list contract addresses. Write them down.</li><li><strong>Which files.</strong> Many reports cover only some contracts. A report on the token contract says nothing about the staking, bridge or vault contracts that hold user funds.</li><li><strong>What was out of scope.</strong> Off-chain parts, oracles, admin key handling and economic design are often excluded.</li><li><strong>Dates.</strong> The review period, and the date the fixes were reviewed. Compare with when the contracts were deployed.</li></ul>
+<h2 id="does-it-match-what-is-deployed">Does it match what is deployed?</h2>
+<p>This is where many &quot;audited&quot; claims fall apart.</p>
+<ul><li>Compare the contract addresses in the report with the addresses in the project's official docs and on the explorer.</li><li>If the report names a commit instead, compare the verified source on the explorer with the audited code at that commit. Even a quick check of contract names, function lists and key constants catches obvious mismatches. A full byte-level comparison needs a developer.</li><li>If the contract is upgradeable (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/audit-report-reading/../token-contract-check/SKILL.md">token-contract-check</a>), check when it was last upgraded. Code deployed after the audit date was not covered by it.</li></ul>
+<h2 id="read-the-findings">Read the findings</h2>
+<p>Reports sort issues by severity. Names differ between firms, but most use something like critical, high, medium, low and informational. Read the firm's own definitions in the report.</p>
+<p>For each critical, high and medium finding, record:</p>
+<pre><code class="language-text">id | severity | short description | status (fixed / partly fixed / acknowledged / open) | verified by auditor?</code></pre>
+<ul><li><strong>Fixed and verified</strong> means the auditor checked the fix. Better than &quot;fixed&quot; claimed by the team alone.</li><li><strong>Acknowledged</strong> means the team read it and chose not to change the code. Read their reason. It may be fine, or it may be the problem.</li><li><strong>Centralisation findings</strong> are common: an owner can mint, pause, upgrade or change fees. Teams often acknowledge these rather than fix them, which means the power still exists.</li></ul>
+<h2 id="weigh-it-fairly">Weigh it fairly</h2>
+<ul><li>More audits from different firms, a public bug bounty with real payouts, and a long time running with significant value without incident all add confidence. None of them prove safety.</li><li>An audit with many critical findings fixed is not necessarily a bad sign; it may show the audit did its job. Many critical findings left open is.</li><li>A very short report, generic findings that could apply to any contract, or no commit or address at all suggests a low-effort review.</li></ul>
+<h2 id="summary-for-the-user">Summary for the user</h2>
+<p>Write it in plain words:</p>
+<pre><code class="language-text">Audit firm and where the report was confirmed
+Scope: contracts covered / not covered
+Matches deployed code: yes / no / could not confirm, with how you checked
+Findings: counts by severity, and the open or acknowledged ones explained
+Code changes since the audit: ...
+Other assurance: other audits, bug bounty, time live</code></pre>
+<p>Close by stating that an audit lowers the chance of known kinds of bugs in the reviewed code, and cannot rule out loss.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill audit-report-reading</code></pre><p>Or copy the <code>skills/audit-report-reading</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#is-the-audit-real">Is the audit real?</a></li><li><a href="#what-exactly-was-reviewed">What exactly was reviewed?</a></li><li><a href="#does-it-match-what-is-deployed">Does it match what is deployed?</a></li><li><a href="#read-the-findings">Read the findings</a></li><li><a href="#weigh-it-fairly">Weigh it fairly</a></li><li><a href="#summary-for-the-user">Summary for the user</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

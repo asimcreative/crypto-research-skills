@@ -1,0 +1,22 @@
+{
+  "name": "crypto-research-skills",
+  "version": "1.0.0",
+  "description": "Researching a crypto token or project before you put money in. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/crypto-research-skills/",
+  "repository": "https://github.com/asimcreative/crypto-research-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "crypto",
+    "cryptocurrency",
+    "crypto-research"
+  ]
+}

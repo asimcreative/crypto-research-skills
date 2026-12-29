@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Volume Check: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/trading-volume-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Trading Volume Check: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade patterns and exchange quality, and estimates the...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/trading-volume-check/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Trading Volume Check","name":"Trading Volume Check","description":"Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade patterns and exchange quality, and estimates the cost of a trade of the user's size. Use when someone asks \"is this volume fake\", \"wash trading\", \"where can I sell this token\", \"why is volume so high for a small coin\", \"order book depth\", or \"is this exchange legit\".","url":"https://asimcreative.github.io/crypto-research-skills/skill/trading-volume-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"trading volume check, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/trading-volume-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Trading Volume Check","item":"https://asimcreative.github.io/crypto-research-skills/skill/trading-volume-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Trading Volume Check</nav>
+<h1>Trading Volume Check</h1>
+<p>Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade patterns and exchange quality, and estimates the cost of a trade of the user's size. Use when someone asks &quot;is this volume fake&quot;, &quot;wash trading&quot;, &quot;where can I sell this token&quot;, &quot;why is volume so high for a small coin&quot;, &quot;order book depth&quot;, or &quot;is this exchange legit&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/trading-volume-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>Volume is quoted everywhere as proof that a token is popular and easy to trade. Reported volume can be inflated by exchanges chasing rankings, by market makers trading with themselves, and by bots on decentralised exchanges. What a holder needs to know is simpler: if I need to sell my size, where can I do it, and at what cost? This skill answers that with depth and spread, and treats headline volume as a claim to test.</p>
+<h2 id="questions-to-ask">Questions to ask</h2>
+<ul><li>Which token, by contract address and chain, so the right markets are found.</li><li>The size the user might trade, in their own currency.</li><li>Which exchanges the user can actually use. Access depends on the country they live in and each exchange's licensing there; the user should check the exchange's own terms and their regulator, and the agent should not assume.</li></ul>
+<h2 id="map-the-markets">Map the markets</h2>
+<p>From a market data site, list the markets where the token trades: exchange, pair, reported 24-hour volume, and share of total volume. Then note:</p>
+<ul><li>How much of the reported volume sits on one or two venues.</li><li>Whether those venues are well known, with public company details, licensing where they operate, and a record of letting users withdraw. A token whose volume is mostly on obscure venues is harder to exit than the headline suggests.</li><li>Decentralised exchange pools separately (see <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/trading-volume-check/../liquidity-pool-check/SKILL.md">liquidity-pool-check</a>).</li></ul>
+<h2 id="depth-and-spread">Depth and spread</h2>
+<p>These are harder to fake than volume, because they are orders resting in the book that others can trade against.</p>
+<pre><code class="language-text">mid_price   = (best_bid + best_ask) / 2
+spread_pct  = (best_ask - best_bid) / mid_price x 100
+depth_2pct  = value of buy orders within 2% below mid   (and sell orders within 2% above)</code></pre>
+<p>Many data sites show depth within 2% of the price for each market. Use the exchange's own order book to confirm for the market that matters.</p>
+<p>Hypothetical example, for method only. Best bid 0.995, best ask 1.005, so mid is 1.000 and the spread is 1%. Buy orders within 2% below mid total 8,000. Reported 24-hour volume is 5,000,000. A seller of 20,000 would eat through more than the whole 2% band and push price lower still. Depth this thin next to that much volume does not fit together; something in the volume figure is likely not organic.</p>
+<h2 id="signs-the-volume-is-not-real">Signs the volume is not real</h2>
+<p>None of these proves wash trading alone. Several together are strong evidence.</p>
+<ul><li>Volume very large compared with market cap and with depth, as in the example above.</li><li>Volume flat across all hours of the day, with no rise and fall around active trading hours.</li><li>Many trades of the same size, or round sizes, at regular intervals.</li><li>Large volume with almost no price movement, day after day.</li><li>Volume on one obscure exchange far above volume on better-known ones for the same token.</li><li>On decentralised exchanges, a small number of addresses making most of the trades, often buying and selling back and forth.</li></ul>
+<p>Some data sites publish adjusted or &quot;trusted&quot; volume figures that try to remove suspect venues. Note which method you used and where the figure came from.</p>
+<h2 id="cost-of-the-user-s-trade">Cost of the user's trade</h2>
+<p>For each market the user can use:</p>
+<ul><li>Spread cost: about half the spread on entry and half on exit for a market order at small size.</li><li>Walk the order book: add up orders on the side the user would hit until their size is filled, and find the average fill price. Compare with mid.</li><li>Add the exchange's trading fee from its own fee page.</li></ul>
+<p>Report the total as a percent of the trade value. If the user's size would move the price by more than a small amount, say so and suggest they consider the cost before deciding, rather than suggesting a trade.</p>
+<h2 id="exchange-checks">Exchange checks</h2>
+<p>If the user would hold funds on an exchange to trade:</p>
+<ul><li>Does it publish proof-of-reserves or audited accounts, and what do they cover? Proof of reserves often shows assets without showing all liabilities.</li><li>Are there recent reports of withdrawal delays?</li><li>Is it licensed or registered where the user lives? Check the regulator's official register, not the exchange's claim.</li></ul>
+<h2 id="what-to-hand-back">What to hand back</h2>
+<p>Markets table with venues and shares, spread and 2% depth for the main markets, the list of wash-trading signs found, the estimated cost for the user's size with arithmetic, and exchange notes. The agent does not open accounts, move funds or place orders.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill trading-volume-check</code></pre><p>Or copy the <code>skills/trading-volume-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#questions-to-ask">Questions to ask</a></li><li><a href="#map-the-markets">Map the markets</a></li><li><a href="#depth-and-spread">Depth and spread</a></li><li><a href="#signs-the-volume-is-not-real">Signs the volume is not real</a></li><li><a href="#cost-of-the-user-s-trade">Cost of the user's trade</a></li><li><a href="#exchange-checks">Exchange checks</a></li><li><a href="#what-to-hand-back">What to hand back</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../governance-treasury-check/">Governance and Treasury Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

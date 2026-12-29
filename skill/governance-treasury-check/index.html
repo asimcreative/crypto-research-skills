@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governance and Treasury Check: free agent skill | Crypto Research Skills</title>
+<meta name="description" content="Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/crypto-research-skills/skill/governance-treasury-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Research Skills">
+<meta property="og:title" content="Governance and Treasury Check: free agent skill | Crypto Research Skills">
+<meta property="og:description" content="Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency powers, token voting power, turnout and what...">
+<meta property="og:url" content="https://asimcreative.github.io/crypto-research-skills/skill/governance-treasury-check/">
+<meta property="og:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Crypto Research Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/crypto-research-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2d6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/crypto-research-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Governance and Treasury Check","name":"Governance and Treasury Check","description":"Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency powers, token voting power, turnout and what the treasury holds. Use when someone asks \"is this DAO decentralised\", \"who controls the treasury\", \"what is the multisig threshold\", \"can governance be taken over\", \"how long is the timelock\", or \"how much runway does the treasury have\".","url":"https://asimcreative.github.io/crypto-research-skills/skill/governance-treasury-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"governance treasury check, crypto, cryptocurrency, crypto-research, due-diligence, tokenomics","isPartOf":{"@type":"CreativeWork","name":"Crypto Research Skills","url":"https://asimcreative.github.io/crypto-research-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/crypto-research-skills/skill/governance-treasury-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Crypto Research Skills","item":"https://asimcreative.github.io/crypto-research-skills/"},{"@type":"ListItem","position":2,"name":"Governance and Treasury Check","item":"https://asimcreative.github.io/crypto-research-skills/skill/governance-treasury-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto Research Skills</a> / Governance and Treasury Check</nav>
+<h1>Governance and Treasury Check</h1>
+<p>Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency powers, token voting power, turnout and what the treasury holds. Use when someone asks &quot;is this DAO decentralised&quot;, &quot;who controls the treasury&quot;, &quot;what is the multisig threshold&quot;, &quot;can governance be taken over&quot;, &quot;how long is the timelock&quot;, or &quot;how much runway does the treasury have&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/governance-treasury-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and research. They are not financial or legal advice, they make no buy or sell calls, and no amount of research removes the risk of losing money. Crypto assets can lose all their value.</p>
+<div class="layout">
+<article class="skill">
+<p>Many projects describe themselves as run by their community, while a few people hold keys that can upgrade the contracts, move the treasury or pause everything. That is not always bad; early projects often need fast fixes. The user should know who holds which power, how fast they can use it, and what the treasury can pay for. This skill maps that from on-chain facts and the governance record.</p>
+<h2 id="map-every-lever">Map every lever</h2>
+<p>List the powers that exist and who holds each one. Start from <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/governance-treasury-check/../token-contract-check/SKILL.md">token-contract-check</a> for the token, then repeat for the protocol's main contracts.</p>
+<pre><code class="language-text">power | contract | held by | type of holder | delay before it takes effect</code></pre>
+<p>Typical powers: upgrade contracts, change fees or interest settings, add or remove collateral, change oracle sources, mint tokens, pause, move treasury funds, change the rules of governance itself.</p>
+<p>Types of holder, from fastest and most concentrated to slowest and widest:</p>
+<ol><li>A single wallet.</li><li>A multisig wallet that needs some number of signers out of a set.</li><li>A timelock in front of a multisig or vote, which forces a waiting period before changes run.</li><li>An on-chain token vote that executes automatically.</li></ol>
+<h2 id="check-the-multisigs">Check the multisigs</h2>
+<p>For each multisig, read on chain, not from the docs:</p>
+<ul><li>Threshold and number of signers, for example 3 of 5.</li><li>Signer addresses. Are signers named publicly? Are any of them obviously the same person, such as several addresses funded from the same wallet?</li><li>Whether signers are independent of the core team.</li><li>Recent transactions: what was signed, how often, and whether it matched public announcements.</li></ul>
+<p>A low threshold, unnamed signers, or signers all from one company mean the community governance described elsewhere may not be where decisions are made.</p>
+<h2 id="timelocks-and-emergency-powers">Timelocks and emergency powers</h2>
+<ul><li>Find the delay on the timelock contract itself. A delay gives users time to see a change coming and leave if they disagree. A very short delay gives little protection.</li><li>Check which functions bypass the timelock. Emergency &quot;guardian&quot; roles that can pause or cancel are common. Pausing to stop a hack is reasonable; a guardian that can also move funds is a different matter.</li></ul>
+<h2 id="token-voting">Token voting</h2>
+<p>If the project uses token votes:</p>
+<ul><li><strong>Who holds the votes.</strong> Use <a href="https://github.com/asimcreative/crypto-research-skills/blob/main/skills/governance-treasury-check/../holder-concentration-check/SKILL.md">holder-concentration-check</a> on voting power, including delegated votes. If the team, investors and a few delegates together can pass any vote, say so.</li><li><strong>Quorum and pass rules.</strong> What share must vote, and what share must agree.</li><li><strong>Turnout.</strong> Look at recent proposals: share of supply that voted, and whether results were close or near-unanimous.</li><li><strong>Binding or advisory.</strong> Some votes happen off chain and a multisig then decides whether to carry them out. Check whether passed proposals were actually executed.</li><li><strong>Takeover risk.</strong> If voting power can be borrowed or bought cheaply compared with the treasury it controls, a hostile proposal could pass. Note whether the project has defences such as vote delays or snapshot timing.</li></ul>
+<h2 id="treasury">Treasury</h2>
+<ul><li>List the treasury addresses from the docs and confirm on chain.</li><li>Break holdings down: the project's own token, stablecoins, major coins, other tokens.</li><li>Treasury value held in the project's own token is not the same as money. Selling it pushes the price down, and its value falls when the token falls.</li><li>Estimate runway if the project publishes spending: stable assets divided by monthly spending. If spending is not published, say so; that is itself a transparency gap.</li><li>Check recent large outflows and whether each one matches an approved proposal or a public report.</li></ul>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p>A protocol says it is community governed. On chain, the upgrade role belongs to a 2 of 4 multisig with no timelock, and all four signers were funded from one address. Votes happen off chain and are carried out by the same multisig. The treasury is mostly in its own token. Plain summary: two keys, possibly controlled by one group, can change anything immediately, and the treasury's spending power depends on the token price. That is a fact pattern for the user to weigh, not a verdict.</p>
+<h2 id="report">Report</h2>
+<p>Give the power map, multisig details, timelock delays and bypasses, voting concentration and turnout, the treasury breakdown and runway, and a short &quot;who can change what, and how fast&quot; summary. List anything you could not confirm on chain.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/crypto-research-skills --skill governance-treasury-check</code></pre><p>Or copy the <code>skills/governance-treasury-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#map-every-lever">Map every lever</a></li><li><a href="#check-the-multisigs">Check the multisigs</a></li><li><a href="#timelocks-and-emergency-powers">Timelocks and emergency powers</a></li><li><a href="#token-voting">Token voting</a></li><li><a href="#treasury">Treasury</a></li><li><a href="#hypothetical-example">Hypothetical example</a></li><li><a href="#report">Report</a></li></ul></div>
+<div class="box"><h2>More Crypto Research Skills</h2><ul><li><a href="../audit-report-reading/">Audit Report Reading</a></li><li><a href="../block-explorer-reading/">Block Explorer Reading</a></li><li><a href="../community-signal-check/">Community Signal Check</a></li><li><a href="../holder-concentration-check/">Holder Concentration Check</a></li><li><a href="../liquidity-pool-check/">Liquidity Pool Check</a></li><li><a href="../scam-red-flags-screen/">Scam Red Flags Screen</a></li><li><a href="../stablecoin-backing-check/">Stablecoin Backing Check</a></li><li><a href="../team-background-check/">Team Background Check</a></li><li><a href="../token-contract-check/">Token Contract Check</a></li><li><a href="../token-research-report/">Token Research Report</a></li><li><a href="../tokenomics-review/">Tokenomics Review</a></li><li><a href="../trading-volume-check/">Trading Volume Check</a></li><li><a href="../usage-metrics-check/">Usage Metrics Check</a></li><li><a href="../vesting-unlock-calendar/">Vesting Unlock Calendar</a></li><li><a href="../wallet-approval-review/">Wallet Approval Review</a></li><li><a href="../whitepaper-reading/">Whitepaper Reading</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
