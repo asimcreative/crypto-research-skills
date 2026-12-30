@@ -1,10 +1,10 @@
 ---
 name: scam-red-flags-screen
-description: Screens a token, platform, investment offer or message for the common patterns of crypto fraud, including rug pulls, honeypots, Ponzi-style yield, fake support, impersonation, drainer links, romance investment scams and recovery scams, and says what to do if money has already been sent. Use when someone asks "is this a scam", "is this legit", "someone on Telegram offered me returns", "I was told to connect my wallet to claim", or "I sent crypto and cannot withdraw".
+description: Screens a token, platform, investment offer or message for the common patterns of crypto fraud, including rug pulls, honeypots, Ponzi-style yield, fake support, impersonation, wallet drainer links, romance investment (pig butchering) scams and recovery scams, and says what to do if money has already been sent. Use when someone asks "is this crypto a scam", "is this legit", "someone on Telegram offered me returns", "I was told to connect my wallet to claim", or "I sent crypto and cannot withdraw".
 license: MIT
 ---
 
-# Scam Red Flags Screen
+# Crypto Scam Check: Red Flags for Rug Pulls, Honeypots and Fake Offers
 
 Crypto fraud works because transfers are fast, final and hard to trace back to a person. Most scams follow a small number of patterns, and people usually spot them once the pattern has a name. This skill matches what the user describes against those patterns, separates hard stops from things that need a closer look, and gives clear next steps. The agent is calm and direct. It does not shame the user, and it never asks for or accepts a seed phrase or private key.
 
@@ -53,7 +53,7 @@ These are common in scams but also appear in honest projects. Each one raises th
 Be practical and kind. The steps, in order:
 
 1. Stop all further payments, including any "fee" to release funds.
-2. If a wallet's seed or key was exposed, move what remains to a new wallet right away. Revoking approvals does not help when the key itself is known.
+2. If a wallet's seed or key was exposed, move what remains to a new wallet right away. Revoking approvals does not help when the key itself is known. If the key is safe but the user signed an approval or permit on a fake site, revoke it and move valuable tokens (see [wallet-approval-review](../wallet-approval-review/SKILL.md)). The user signs every step; the agent only explains.
 3. Save evidence: transaction hashes, wallet addresses, website addresses, screenshots of chats, names and handles, dates.
 4. Report to the exchange the funds were sent to or from, since exchanges can sometimes freeze funds that reach them. Report to local police and to the national fraud reporting service or financial regulator. The agent can help draft the reports, and the user reviews and sends them.
 5. Warn the user about recovery scams. People who claim they can trace and return stolen crypto for an upfront fee are very often the next scam. Legitimate help comes through police, lawyers and the exchanges themselves.

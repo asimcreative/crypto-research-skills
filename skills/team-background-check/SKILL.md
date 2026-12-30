@@ -1,10 +1,10 @@
 ---
 name: team-background-check
-description: Checks the people behind a crypto project using public professional records, past projects, code history and official registries, and separates verified facts from self-made claims, including how to weigh an anonymous team. Use when someone asks "who is behind this token", "is the team doxxed", "are these founders real", "check the team on this project", or "the advisors look fake".
+description: Checks the people behind a crypto project using public professional records, past projects, code history and official company registries, and separates verified facts from self-made claims, including how to weigh an anonymous team. Use when someone asks "who is behind this token", "is the team doxxed", "are these founders real", "check the team on this crypto project", "fake team photos", or "the advisors look fake".
 license: MIT
 ---
 
-# Team Background Check
+# Crypto Project Team Background Check
 
 When a project fails or disappears, the question that matters is who was responsible and whether they can be found. This skill builds a short, sourced profile of each key person from public professional information, checks the claims the project makes about them, and states clearly how much of the team is verified. It is research into public roles, not into private lives. The agent does not contact anyone without the user's explicit OK.
 

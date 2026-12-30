@@ -1,10 +1,10 @@
 ---
 name: trading-volume-check
-description: Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade patterns and exchange quality, and estimates the cost of a trade of the user's size. Use when someone asks "is this volume fake", "wash trading", "where can I sell this token", "why is volume so high for a small coin", "order book depth", or "is this exchange legit".
+description: Checks where a token trades and whether its reported trading volume is real, using order book depth, bid-ask spread, volume against market cap, trade patterns and exchange quality, and estimates the cost of a trade of the user's size. Use when someone asks "is this volume fake", "how to spot wash trading", "where can I sell this token", "why is volume so high for a small coin", "order book depth", or "is this exchange legit".
 license: MIT
 ---
 
-# Trading Volume Check
+# Fake Trading Volume Check: Wash Trading, Order Book Depth and Spread
 
 Volume is quoted everywhere as proof that a token is popular and easy to trade. Reported volume can be inflated by exchanges chasing rankings, by market makers trading with themselves, and by bots on decentralised exchanges. What a holder needs to know is simpler: if I need to sell my size, where can I do it, and at what cost? This skill answers that with depth and spread, and treats headline volume as a claim to test.
 
@@ -34,7 +34,7 @@ depth_2pct  = value of buy orders within 2% below mid   (and sell orders within 
 
 Many data sites show depth within 2% of the price for each market. Use the exchange's own order book to confirm for the market that matters.
 
-Hypothetical example, for method only. Best bid 0.995, best ask 1.005, so mid is 1.000 and the spread is 1%. Buy orders within 2% below mid total 8,000. Reported 24-hour volume is 5,000,000. A seller of 20,000 would eat through more than the whole 2% band and push price lower still. Depth this thin next to that much volume does not fit together; something in the volume figure is likely not organic.
+Hypothetical example, for method only. Best bid 0.995, best ask 1.005, so mid is 1.000 and the spread is 0.010 / 1.000 = 1%. Buy orders within 2% below mid are worth 8,000 in total. Reported 24-hour volume is 5,000,000, which is 625 times that depth. A seller of 20,000 worth would eat through the whole 2% band, more than twice over, and push price lower still. Depth this thin next to that much volume does not fit together; something in the volume figure is likely not organic.
 
 ## Signs the volume is not real
 

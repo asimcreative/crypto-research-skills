@@ -1,10 +1,10 @@
 ---
 name: community-signal-check
-description: Assesses a crypto project's community channels and social presence for real engagement versus bought followers, bot activity, undisclosed paid promotion, handle changes and how moderators treat hard questions. Use when someone asks "is this community real", "are these followers bots", "the Telegram has 50k members", "lots of influencers are shilling this", "why did they ban me for asking", or wants to judge hype around a token.
+description: Assesses a crypto project's Telegram, Discord and social accounts for real engagement versus bought followers, bot activity, undisclosed paid promotion, handle changes and how moderators treat hard questions. Use when someone asks "is this crypto community real", "are these followers bots", "the Telegram has 50k members", "lots of influencers are shilling this", "why did they ban me for asking", or wants to judge the hype around a token.
 license: MIT
 ---
 
-# Community Signal Check
+# Is This Crypto Community Real? Bot, Follower and Shill Check
 
 Follower counts and group sizes are the easiest numbers in crypto to fake, and the most quoted. A real community argues, asks hard questions, builds things and sticks around when the price falls. A bought one posts rocket emojis and goes silent. This skill looks past the counts at the quality of activity and at how the project handles criticism. It only observes public channels. The agent does not join groups, post, reply or message anyone on the user's behalf without the user's OK.
 

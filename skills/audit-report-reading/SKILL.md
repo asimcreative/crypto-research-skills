@@ -1,10 +1,10 @@
 ---
 name: audit-report-reading
-description: Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity, and which findings were fixed or only acknowledged. Use when someone says "it's audited, so it's safe", asks "is this audit real", "what does this audit say", "are the critical issues fixed", or shares an audit PDF or a badge on a project site.
+description: Reads a smart contract security audit report and checks that it is genuine, that it covers the contracts actually deployed, what was found at each severity, and which findings were fixed or only acknowledged. Use when someone says "it's audited, so it's safe", asks "is this audit real", "how to read a smart contract audit", "what does this audit say", "are the critical issues fixed", or shares an audit PDF or an audit badge on a project site.
 license: MIT
 ---
 
-# Audit Report Reading
+# How to Read a Smart Contract Audit Report
 
 "Audited" is one of the most overused words in crypto marketing. An audit is a time-limited review, by one firm, of specific code at one moment. It can be excellent and still miss bugs, it can cover code that is not the code now running, and it can list serious problems the team chose not to fix. Some audit badges are simply fake. This skill checks whether the audit is real, what it covered, and what it really found.
 

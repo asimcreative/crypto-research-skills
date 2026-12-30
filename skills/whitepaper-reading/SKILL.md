@@ -1,10 +1,10 @@
 ---
 name: whitepaper-reading
-description: Reads a crypto project's whitepaper or litepaper critically and turns it into a short list of claims, assumptions and open questions, so the reader knows what the paper proves and what it only promises. Use when someone shares a whitepaper PDF or link and asks "is this whitepaper legit", "summarize this whitepaper", "what does this token actually do", or "does this project even need a token".
+description: Reads a crypto project's whitepaper or litepaper critically and turns it into a short list of claims, assumptions and open questions, so the reader knows what the paper proves and what it only promises. Use when someone shares a whitepaper PDF or link and asks "how to read a crypto whitepaper", "is this whitepaper legit", "summarize this whitepaper", "what does this token actually do", or "does this project even need a token".
 license: MIT
 ---
 
-# Whitepaper Reading
+# How to Read and Evaluate a Crypto Whitepaper
 
 A whitepaper is written by the people who hope you will buy the token. Some are careful technical papers. Many are marketing with a few equations added. This skill reads one the way a sceptical engineer and a sceptical investor would read it together: it separates what is built from what is planned, finds the one or two assumptions everything rests on, and lists the questions the paper leaves open. The agent summarises and questions. It does not tell the user whether to buy.
 
@@ -41,7 +41,7 @@ Treat adjectives as claims to test. "Deflationary" means nothing until you know 
 - **Numbers with no source.** Market size, user counts, partner counts. Ask where each one came from.
 - **Partners the partner never named.** Check the partner's own site or channels for the announcement.
 - **Fixed or very high yields.** Yield has to be paid by someone. If the paper cannot say who, flag it.
-- **Jargon that never becomes a process.** Ask the agent to rewrite the section as three plain steps. If that cannot be done, the section probably says nothing.
+- **Jargon that never becomes a process.** Rewrite the section as three plain steps. If that cannot be done, the section probably says nothing.
 - **A roadmap of quarters with no checkable deliverables.**
 - **No section on risks, limits or attacks.** Serious technical papers discuss failure.
 - **A disclaimer that contradicts the pitch.** For example, the body hints at returns while the legal section says the token gives no rights to anything. The legal section is the part that binds.

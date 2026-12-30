@@ -1,10 +1,10 @@
 ---
 name: wallet-approval-review
-description: Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to revoke, while the user signs every revoke themselves. Also explains signature requests such as permits before they are signed. Use when someone asks "how do I revoke approvals", "what contracts can spend my tokens", "unlimited approval", "is this signature safe", "setApprovalForAll", or worries after visiting a suspicious site.
+description: Helps a user list the token and NFT spending approvals their own wallet has granted, identify each spender, rank which ones are risky, and plan which to revoke, while the user signs every revoke themselves. Also explains signature requests such as permits before they are signed. Use when someone asks "how do I revoke token approvals", "what contracts can spend my tokens", "unlimited approval", "is this signature safe", "setApprovalForAll", "wallet drainer", or worries after visiting a suspicious site.
 license: MIT
 ---
 
-# Wallet Approval Review
+# Check and Revoke Token Approvals in Your Crypto Wallet
 
 On smart-contract chains, using an app often means giving its contract permission to move a token from your wallet. That permission stays in place after you leave the app, often for an unlimited amount, until you remove it. Old approvals to contracts that are later hacked, and approvals tricked out of users by fake sites, are a common way wallets are emptied. This skill reviews the approvals on the user's own wallet, explains each one, and helps plan clean-up. The user does all signing. The agent never asks for a seed phrase or private key, never connects to the wallet and never sends a transaction.
 
@@ -12,7 +12,8 @@ On smart-contract chains, using an app often means giving its contract permissio
 
 - **Token allowance.** A token contract records that a spender may move up to a set amount of the owner's tokens. Apps often ask for the largest possible amount, which wallets and tools show as "unlimited".
 - **Approval for all.** For NFT collections, one approval can let an operator move every item in that collection, including ones bought later.
-- **Signed permits.** Some tokens and some shared permit contracts accept an off-chain signature that creates an allowance. Signing it costs no fee and looks like a harmless message, but it grants spending rights. Anyone holding the signature can submit it.
+- **Signed permits.** Some tokens and some shared permit contracts accept an off-chain signature that creates an allowance. Signing it costs no fee and looks like a harmless message, but it grants spending rights. Anyone holding the signature can submit it until its deadline passes. A signature that has not been submitted yet does not show up in any approval list, so a clean list does not prove that a recent odd signature was harmless.
+- **Shared approval contracts.** Some apps ask you to approve one shared permit contract once, then grant each app its own allowance inside it by signature. An approval checker may show only the one approval to the shared contract. Look for a view of the allowances held inside it, or revoke the approval to the shared contract itself if you no longer need it.
 - **Delegates on other chains.** On Solana, a token account can have a delegate allowed to move a set amount. The same review idea applies.
 
 ## First, what happened?
@@ -20,7 +21,7 @@ On smart-contract chains, using an app often means giving its contract permissio
 Ask the user which situation they are in, because the advice differs:
 
 1. **Routine clean-up.** No sign of trouble. Go through the list calmly.
-2. **Signed something odd or visited a suspicious site.** Review now, and revoke anything granted to an unknown spender around that time.
+2. **Signed something odd or visited a suspicious site.** Review now, and revoke anything granted to an unknown spender around that time. Drainers often act within minutes, so check the wallet's recent outgoing transfers on the explorer first. If an unsubmitted permit may exist, moving the affected tokens to a fresh wallet is the safer step, since revoking cannot cancel a signature nobody has used yet.
 3. **Seed phrase or private key exposed.** Revoking is not enough, because the attacker can sign anything. The urgent step is to create a new wallet on a clean device and move remaining funds there, starting with the most valuable. Say this first.
 
 ## List the approvals
@@ -50,7 +51,7 @@ A revoke is an on-chain transaction from the user's wallet that sets the allowan
 
 - They should open the revoke tool from a trusted address, not a link someone sent.
 - The wallet's confirmation screen should show an approve call with an amount of zero, or approval for all set to false, for the right token and spender. If the screen shows anything else, such as a transfer or a new approval, stop.
-- If the wallet holds little of value, the fees may cost more than the risk. Let the user weigh that.
+- If the wallet holds little of value, the fees may cost more than the risk. Let the user weigh that, and remind them that an approval also covers tokens of that kind that arrive in the wallet later.
 
 Get the user's explicit go-ahead for the plan, then let them do each revoke. Confirm afterwards by refreshing the approval list.
 

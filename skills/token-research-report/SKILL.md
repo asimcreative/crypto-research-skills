@@ -1,10 +1,10 @@
 ---
 name: token-research-report
-description: Pulls the findings of a token or project review into one dated, sourced research note with a plain summary, ranked risks, open questions and what would change the picture, without a buy or sell call. Use when someone asks to "write up my research on this token", "make a due diligence report", "summarise everything we found", "one-page crypto research note", or wants to share research with friends or a group.
+description: Pulls the findings of a token or project review into one dated, sourced crypto research note with a plain summary, ranked risks, open questions and what would change the picture, without a buy or sell call. Use when someone asks to "write up my research on this token", "make a crypto due diligence report", "summarise everything we found", "one-page token research note", or wants to share research with friends or a group.
 license: MIT
 ---
 
-# Token Research Report
+# Crypto Token Research Report: A Sourced Due Diligence Note
 
 Research that lives in scattered notes and open tabs gets forgotten, and the reader cannot tell which claims were checked. This skill turns the work done with the other skills into one short note that a busy reader can trust: every fact has a source and a date, every gap is named, and the risks are ranked by how much they could hurt a holder. The note informs a decision. It never makes one, and it carries no price target and no buy or sell call.
 
