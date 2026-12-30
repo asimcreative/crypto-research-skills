@@ -1,10 +1,10 @@
 ---
 name: block-explorer-reading
-description: Teaches how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a contract from a wallet and avoid fake token transfers and poisoned addresses. Use when someone pastes a transaction hash or address and asks "did my transaction go through", "what does this transaction mean", "where did my tokens go", "how do I read Etherscan", or "trace this wallet".
+description: Explains how to read a block explorer page for a transaction, a wallet address or a token, so a beginner can confirm a payment, see where funds went, tell a contract from a wallet and avoid fake token transfers and poisoned addresses. Use when someone pastes a transaction hash or address and asks "did my transaction go through", "transaction pending for hours", "what does this transaction mean", "where did my tokens go", "how do I read Etherscan", or "trace this wallet".
 license: MIT
 ---
 
-# Block Explorer Reading
+# How to Read a Block Explorer: Transactions, Addresses and Tokens
 
 A block explorer is a public website that shows what is recorded on a blockchain: every transaction, every address balance and every token contract. It is the first tool for almost every on-chain question, and it is read-only, so looking costs nothing and risks nothing. This skill explains what each part of the page means, in what order to read it, and the tricks that make beginners misread it. The agent explains what the page shows. It never asks for keys and never connects a wallet to the explorer.
 
@@ -24,7 +24,7 @@ For chains that work like accounts with balances (most smart-contract chains), r
 5. **Value.** The amount of the chain's native coin sent. Zero is normal for token transfers.
 6. **Token transfers.** A separate section listing the tokens that actually moved, from whom, to whom. This is where the real recipient of a token transfer shows up.
 7. **Method or function.** The action called, such as transfer, approve, swap. An "approve" moves nothing but grants spending rights (see [wallet-approval-review](../wallet-approval-review/SKILL.md)).
-8. **Fee.** Gas used times gas price, paid in the native coin.
+8. **Fee.** Gas used times the effective gas price, paid in the native coin. On many chains that price is a base fee plus a priority tip, and some layer 2 networks add a separate charge for posting data to the main chain, so the total can differ from a simple gas x price sum.
 9. **Internal transactions and logs.** Movements made by contracts during the call. Check these when funds seem to vanish inside a swap or a bridge.
 
 ## Reading a transaction on a coin-output chain
@@ -45,8 +45,9 @@ Bitcoin and similar chains do not have balances on accounts. A transaction spend
 
 - **Fake tokens.** Anyone can create a token named after a famous stablecoin or coin. Check the contract address of a token in the transfer, not its name or logo.
 - **Fake transfers in history.** Scammers make zero-value or tiny transfers so that a lookalike address appears in the user's history. Never copy an address from history without checking all of it.
+- **Wrong network on a deposit.** If a user sent to an exchange on a network the exchange does not support for that coin, the transaction shows success on chain but the exchange may not credit it. Only the exchange's support, reached through its official site, can say whether it can recover it.
 - **Spam tokens with a website in the name.** Visiting that site and connecting a wallet is how many drains start. Ignore them; do not try to sell or move them.
-- **"Pending" for a long time.** Usually a fee set too low, or a stuck earlier transaction from the same address on account-based chains. Explain the options the user's wallet offers, and let the user act.
+- **"Pending" for a long time.** Usually a fee set too low. On account-based chains every transaction from an address has a sequence number (nonce), so one stuck transaction blocks all later ones from that address. Wallets usually offer "speed up" (same nonce, higher fee) or "cancel" (a zero-value transaction to yourself with the same nonce and a higher fee). On Bitcoin-style chains the options are fee bumping where the wallet supports it, or waiting. Explain the options the user's wallet offers, and let the user act; the agent does not send anything.
 
 ## Tracing funds a few hops
 

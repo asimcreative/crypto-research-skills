@@ -1,10 +1,10 @@
 ---
 name: tokenomics-review
-description: Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value, allocation to team and investors, emissions, burns and what creates demand, and checks the stated numbers against the chain. Use when someone asks "is the tokenomics good", "what is FDV", "why is market cap so low compared to FDV", "how inflationary is this token", or "who owns most of the supply".
+description: Reviews a token's supply and distribution, including max, total and circulating supply, market cap against fully diluted value (FDV), allocation to team and investors, emissions, burns and what creates demand, and checks the stated numbers against the chain. Use when someone asks "is the tokenomics good", "what is FDV", "market cap vs FDV", "why is market cap so low compared to FDV", "how inflationary is this token", or "who owns most of the supply".
 license: MIT
 ---
 
-# Tokenomics Review
+# Tokenomics Review: Supply, Market Cap vs FDV, Allocation and Inflation
 
 Tokenomics is the plan for how many tokens exist, who gets them, when they reach the market and what, if anything, makes people want to hold them. A strong product can still be a poor token if most of the supply sits with insiders who can sell soon. This skill builds a clean supply picture from primary sources, works out the numbers that matter, and names the pressure points. It explains. It never says whether the price is cheap.
 

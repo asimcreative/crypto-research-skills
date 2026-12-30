@@ -1,10 +1,10 @@
 ---
 name: holder-concentration-check
-description: Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing the ones that are not real holders, and looking for linked wallets that one person may control. Use when someone asks "who holds this token", "are the top holders whales", "is the supply concentrated", "is the dev holding a lot", "top 10 holders percentage", or worries about a dump.
+description: Works out how concentrated a token's ownership really is by labelling the top holder addresses (exchanges, pools, vesting, burn, treasury, bridges), removing the ones that are not real holders, and finding linked wallets one person may control. Use when someone asks "who holds this token", "are the top holders whales", "is the supply concentrated", "how much does the dev hold", "top 10 holders percentage", "bundled wallets", or worries about a dump.
 license: MIT
 ---
 
-# Holder Concentration Check
+# Token Holder Concentration Check: Who Really Holds the Supply
 
 The holders tab on a block explorer looks simple and is easy to misread. The biggest address is often an exchange holding coins for thousands of customers, a liquidity pool, or a burn address that nobody controls. Meanwhile one insider may hold a large stake split across many fresh wallets that each look small. This skill labels the top holders, removes the addresses that are not real owners, groups wallets that move together, and gives a concentration figure the user can trust.
 

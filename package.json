@@ -2,7 +2,7 @@
   "name": "crypto-research-skills",
   "version": "1.0.0",
   "private": true,
-  "description": "Agent skills for researching a crypto token or project before you buy",
+  "description": "Crypto research agent skills: token due diligence and scam checks",
   "type": "module",
   "license": "MIT",
   "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",

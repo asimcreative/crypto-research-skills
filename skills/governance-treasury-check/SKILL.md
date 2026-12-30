@@ -1,10 +1,10 @@
 ---
 name: governance-treasury-check
-description: Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency powers, token voting power, turnout and what the treasury holds. Use when someone asks "is this DAO decentralised", "who controls the treasury", "what is the multisig threshold", "can governance be taken over", "how long is the timelock", or "how much runway does the treasury have".
+description: Finds out who can really change a crypto protocol and spend its treasury, by checking admin keys, multisig signers and thresholds, timelocks, emergency powers, token voting power, turnout and what the treasury holds. Use when someone asks "is this DAO really decentralised", "who controls the treasury", "what is the multisig threshold", "can governance be taken over", "how long is the timelock", or "how much runway does the treasury have".
 license: MIT
 ---
 
-# Governance and Treasury Check
+# DAO Governance and Treasury Check: Who Controls the Protocol
 
 Many projects describe themselves as run by their community, while a few people hold keys that can upgrade the contracts, move the treasury or pause everything. That is not always bad; early projects often need fast fixes. The user should know who holds which power, how fast they can use it, and what the treasury can pay for. This skill maps that from on-chain facts and the governance record.
 

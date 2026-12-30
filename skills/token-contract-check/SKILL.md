@@ -1,10 +1,10 @@
 ---
 name: token-contract-check
-description: Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block transfers, change sell taxes or upgrade the code, and confirms the contract address is the real one. Use when someone asks "is this contract safe", "can the dev mint more", "is ownership renounced", "is this a honeypot", "check this token contract", or pastes a contract address.
+description: Reads a token's smart contract on a block explorer, read-only, to find who controls it and what they can do, such as mint new tokens, pause or block transfers, change sell taxes or upgrade the code, and confirms the contract address is the real one. Use when someone asks "is this token contract safe", "can the dev mint more", "is ownership renounced", "is this a honeypot", "why can't I sell my token", "check this token contract", or pastes a contract address.
 license: MIT
 ---
 
-# Token Contract Check
+# Token Contract Check: Mint, Pause, Blacklist, Tax and Honeypot Powers
 
 A token is a program. Whoever controls that program may be able to print more tokens, stop holders from selling, take a cut of every sale, or replace the code entirely. This skill reads the contract and its admin settings on a public block explorer and writes down, in plain words, what powers exist and who holds them. Everything here is read-only. The agent never connects a wallet, never uses a "write" function, and never buys or sells to test.
 
@@ -61,7 +61,7 @@ On chains with a different token model, the same questions have different names.
 
 ## Automated scanners
 
-Token security scanners and honeypot checkers exist and are quick. Use them as a second opinion, name which one you used, and confirm their flags in the source. They miss new tricks and can flag harmless code. Some people test with a tiny buy and sell. That spends the user's money, a honeypot can allow small sells and block large ones, and the agent must not do it.
+Token security scanners and honeypot checkers exist and are quick. Use them as a second opinion, name which one you used, and confirm their flags in the source. They miss new tricks and can flag harmless code. A scanner result is a snapshot: if the owner can still change fees, limits or the blocklist, a "pass" today says nothing about tomorrow. Some people test with a tiny buy and sell. That spends the user's money, a honeypot can allow small sells or sells by chosen wallets and block everyone else later, and the agent must not do it.
 
 ## Write it up
 

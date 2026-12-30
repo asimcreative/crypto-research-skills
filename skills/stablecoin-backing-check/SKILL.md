@@ -1,10 +1,10 @@
 ---
 name: stablecoin-backing-check
-description: Checks what keeps a stablecoin at its peg, whether reserves held by an issuer, crypto collateral locked in contracts or an algorithm, and reviews reserve reports, redemption rights, freeze powers and price history for depegs. Use when someone asks "is this stablecoin safe", "what backs this stablecoin", "attestation vs audit", "can I redeem it for dollars", "why did it depeg", or wants to compare stablecoins before holding one.
+description: Checks what keeps a stablecoin at its peg (reserves held by an issuer, crypto collateral locked in contracts, or an algorithm) and reviews reserve reports, redemption rights, freeze powers and price history for depegs. Use when someone asks "is this stablecoin safe", "what backs this stablecoin", "attestation vs audit", "can I redeem it for dollars", "why did it depeg", or wants to compare stablecoins before holding one.
 license: MIT
 ---
 
-# Stablecoin Backing Check
+# Stablecoin Backing Check: Reserves, Redemption and Depeg Risk
 
 A stablecoin is only as stable as the thing that lets holders swap it back for the reference currency. For some coins that is an issuer holding cash and government bills. For others it is crypto collateral locked in a contract and sold off when it falls. For others it is an incentive design that works until confidence breaks. This skill identifies which kind the coin is, then asks the questions that matter for that kind. It describes risk. It does not rank a coin as safe.
 
@@ -43,7 +43,7 @@ Ask what happens when many holders want out at once. If the answer depends on pe
 - **Contract powers.** Most issuer-backed coins can freeze addresses and some can seize or reissue. Find these in the contract (see [token-contract-check](../token-contract-check/SKILL.md)). This protects against theft and also means the issuer can block a holder.
 - **Price history.** Look at the lowest prices reached on several venues over the coin's life, not just one exchange. Note each depeg, how deep, how long, and the cause the issuer gave.
 - **Where it trades and how deep.** A coin with little market depth can trade below its peg even when reserves are fine (see [trading-volume-check](../trading-volume-check/SKILL.md)).
-- **Yield.** If holding the coin pays interest, find out where that money comes from. Yield always means someone is taking risk with the backing or with the holder's coins.
+- **Yield.** If holding the coin pays interest, find out where that money comes from: interest on reserve assets, lending the coins out, trading strategies, or new token issuance. Each source carries its own risk, and a platform paying the yield adds its own failure risk on top of the coin's. In some countries paying yield on a stablecoin is restricted; check the official rules where the user lives.
 - **Wrapped and bridged copies.** A copy on another chain is backed by the bridge as well as the issuer.
 
 ## Write-up

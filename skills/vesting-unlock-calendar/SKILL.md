@@ -1,10 +1,10 @@
 ---
 name: vesting-unlock-calendar
-description: Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume, and checks the stated schedule against vesting contracts on chain. Use when someone asks "when do the tokens unlock", "how big is the next unlock", "cliff and vesting schedule", "token unlock calendar", or worries about supply hitting the market.
+description: Builds a month-by-month calendar of when locked team, investor and treasury tokens unlock, sizes each unlock against circulating supply and trading volume, and checks the stated vesting schedule against vesting contracts on chain. Use when someone asks "when do the tokens unlock", "how big is the next token unlock", "cliff and vesting schedule", "token unlock calendar", "investor unlock dates", or worries about new supply hitting the market.
 license: MIT
 ---
 
-# Vesting Unlock Calendar
+# Token Unlock Calendar: Vesting Schedule, Cliff and Unlock Size
 
 Most new tokens launch with a small share of supply trading and the rest locked for insiders, the treasury and future rewards. Those locks end on a schedule. This skill turns the schedule into a dated table so the user can see each wave of new supply coming, how large it is compared with what already trades, and whether the chain agrees with what the project published. An unlock is not a sale. It only means the holder can sell.
 
@@ -32,7 +32,7 @@ per_step = (bucket_total - start_release - cliff_release) / number_of_steps
 Hypothetical example, only to show the method. Investors hold 200,000,000 tokens. Nothing at TGE, a 12-month cliff, then monthly release over 24 months, no lump at the cliff.
 
 - Months 1 to 12: 0 per month.
-- Months 13 to 36: 200,000,000 / 24 = 8,333,333 per month.
+- Months 13 to 36: 200,000,000 / 24 = 8,333,333.33 per month. Round each step down and let the last step take the remainder, as most vesting contracts do, so the column sums to exactly 200,000,000.
 - After month 36: fully unlocked.
 
 Now a different design with the same total: 10% at the end of the cliff and the rest monthly over 24 months. Month 12 then releases 20,000,000 at once, and each later month releases 180,000,000 / 24 = 7,500,000. Same total, a very different first unlock. This is why the exact wording matters.

@@ -1,10 +1,10 @@
 ---
 name: usage-metrics-check
-description: Checks whether a crypto protocol or network is really used by looking at fees, revenue, active addresses, transactions, total value locked and retention, and separates organic use from activity paid for by token incentives, airdrop farming or double counting. Use when someone asks "does anyone actually use this", "is TVL real", "how much revenue does this protocol make", "are these active users real", or "fees vs token incentives".
+description: Checks whether a crypto protocol or network is really used by looking at fees, revenue, active addresses, transactions, total value locked (TVL) and retention, and separates organic use from activity paid for by token incentives, airdrop farming or double counting. Use when someone asks "does anyone actually use this", "is TVL real", "how much revenue does this protocol make", "are these active users real", or "fees vs token incentives".
 license: MIT
 ---
 
-# Usage Metrics Check
+# Crypto Usage Metrics Check: Real Users, Fees, Revenue and TVL
 
 Dashboards make every protocol look busy. Total value locked climbs when rewards are high and leaves when they stop. Active address counts jump when people farm an expected airdrop. This skill picks the metrics that fit the kind of project, pulls them from more than one source over a long enough window, and asks one hard question: how much of this activity would remain if nobody were paid to do it?
 
